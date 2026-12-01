@@ -173,7 +173,7 @@ def setup():
     for _, name, url in available:
         print("  正在使用 %s 安装依赖，失败会自动切换下一源" % name, flush=True)
         result = run([python, "-I", "-m", "pip", "install", "--index-url", url,
-            "--only-binary=:all:", "--progress-bar", "off", "--timeout", "15", "--retries", "1", "-r", str(ROOT / "tools" / "requirements.txt")], env=pip_env, check=False, timeout=600)
+            "--only-binary=:all:", "--progress-bar", "off", "--timeout", "15", "--retries", "1", "-r", str(ROOT / "requirements.txt")], env=pip_env, check=False, timeout=600)
         if result.returncode == 0:
             installed = True
             break
