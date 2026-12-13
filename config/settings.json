@@ -1,0 +1,14 @@
+{
+  "password_protect_quit": true,
+  "pet_clothing": "none",
+  "pet_enabled": false,
+  "pet_mood": "happy",
+  "pet_size": 160,
+  "pet_type": "cat",
+  "pet_visible": true,
+  "pet_wander": true,
+  "privacy_bg_type": "color",
+  "privacy_color": "#101827",
+  "privacy_image": "",
+  "ui_theme": "light"
+}
